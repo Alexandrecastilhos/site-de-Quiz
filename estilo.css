@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #001e4d;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.app {
+  background: #012a7b;
+  padding: 25px;
+  border-radius: 15px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.app h1 {
+  color: #fff;
+  margin-bottom: 15px;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.quiz h2 {
+  margin-bottom: 20px;
+  font-size: 18px;
+  color: #f0f0f0;
+}
+
+#answer-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  background: #0048b0;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.1s;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background: #005ee6;
+  transform: scale(1.03);
+}
+
+.btn.correct {
+  background: #28a745 !important;
+}
+
+.btn.incorrect {
+  background: #dc3545 !important;
+}
+
+#next-btn {
+  margin-top: 15px;
+  display: none;
+  background: #00b4d8;
+}
+
+#next-btn:hover {
+  background: #0096c7;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 90%;
+  max-width: 800px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.header-card {
+  text-align: center;
+}
+
+.header-card h1 {
+  font-size: 22px;
+  color: #001e4d;
+}
+
+.muted {
+  color: #555;
+  font-size: 14px;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  align-items: center;
+}
+
+.chart-item {
+  position: relative;
+}
+
+.center-badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 22px;
+  font-weight: bold;
+  color: #001e4d;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: bold;
+  color: #001e4d;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #555;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: center;
+}
+
+.btn.outline {
+  background: transparent;
+  color: #001e4d;
+  border: 2px solid #001e4d;
+  font-weight: 500;
+}
+
+.btn.outline:hover {
+  background: #001e4d;
+  color: white;
+}
+
+.app, .card {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

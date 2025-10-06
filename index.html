@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Quiz</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+	<div class="app">
+        <h1>Quiz</h1>
+        <div class="quiz">
+            <h2 id="question">Question goes here</h2>
+            <div id="answer-buttons">
+                <button class="btn">answer 1</button>
+                <button class="btn">answer 2</button>
+                <button class="btn">answer 3</button>
+                <button class="btn">answer 4</button>
+            </div>
+            <button id="next-btn">Next</button>
+        </div>
+    </div>
+    
+<main class="container">
+    <header class="card header-card">
+      <h1>Aproveitamento das Respostas</h1>
+      <p id="summaryText" class="muted">Resumo do desempenho</p>
+    </header>
+
+    <section class="card charts-grid" aria-label="Resultados">
+      <div class="chart-item">
+        <canvas id="doughnutChart" aria-label="Gráfico de aproveitamento" role="img"></canvas>
+        <div class="center-badge" id="percentBadge" aria-hidden="true"></div>
+      </div>
+
+      <div class="chart-item">
+        <canvas id="barChart" aria-label="Gráfico por tópico" role="img"></canvas>
+      </div>
+    </section>
+
+    <section class="card stats" aria-hidden="false">
+      <div class="stat">
+        <div class="stat-value" id="totalQuestions">0</div>
+        <div class="stat-label">Questões</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value" id="correctAnswers">0</div>
+        <div class="stat-label">Corretas</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value" id="incorrectAnswers">0</div>
+        <div class="stat-label">Incorretas</div>
+      </div>
+      <div class="actions">
+        <button id="exportBtn" class="btn">Exportar PNG</button>
+        <button id="updateDemoBtn" class="btn outline">Testar demo</button>
+      </div>
+    </section>
+  </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
